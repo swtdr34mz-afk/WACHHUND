@@ -2,7 +2,7 @@
 #pragma once
 #include "SwtdHelp.h"
 static const swtd::TipText kTips[] = {
-    { "BITE", u8"Resonance and dirt together: from sniffing to snapping." },
+    { "BITE", u8"From sniffing to snapping. It may howl, it never breaks up." },
     { "LOW", u8"The frequency of the low filter." },
     { "BAND", u8"The frequency of the middle filter." },
     { "HIGH", u8"The frequency of the high filter." },
