@@ -1,6 +1,6 @@
 # WACHHUND
 
-A resonant filter bank with teeth that follows the signal.
+A resonant filter bank with teeth that follows the signal and never bites too hard.
 
 Part of the D4WN COLLECTION: twenty effects made for D4WN, each one also on its own in any DAW.
 
